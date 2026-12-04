@@ -4,6 +4,8 @@ import 'package:southsea_cinema/main.dart';
 void main() {
   testWidgets('Basic app loading test', (WidgetTester tester) async {
     await tester.pumpWidget(const SouthseaCinemaApp());
-    expect(find.text('Welcome to Southsea Cinema'), findsOneWidget);
+    expect(find.text('Southsea Cinema'), findsOneWidget);
+    expect(find.text('Interstellar'), findsOneWidget);
+    expect(find.text('Spirited Away'), findsOneWidget);
   });
 }
