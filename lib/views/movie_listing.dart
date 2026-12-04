@@ -23,7 +23,7 @@ class MovieListing extends StatelessWidget {
           children: [
             // TITLE arranged in a Row (future icons can be added here)
             Row(
-              crossAxisAlignment: CrossAxisAlignment.start,
+              crossAxisAlignment: CrossAxisAlignment.end,
               children: const [
                 Expanded(
                   child: Text(
@@ -40,7 +40,7 @@ class MovieListing extends StatelessWidget {
 
             const SizedBox(height: 12),
 
-            // DESCRIPTION 
+            // DESCRIPTION
             const Text(
               'A thrilling journey across mysterious lands, following a group of explorers as they uncover ancient secrets.',
               style: TextStyle(
@@ -48,7 +48,7 @@ class MovieListing extends StatelessWidget {
                 height: 1.4,
               ),
             ),
-            
+
             const SizedBox(height: 24),
 
             // FUTURE WIDGETS arranged in a Row
@@ -66,4 +66,3 @@ class MovieListing extends StatelessWidget {
     );
   }
 }
-
